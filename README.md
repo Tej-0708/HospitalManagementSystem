@@ -1,11 +1,11 @@
-🏥 Hospital Management System
+Hospital Management System
 
 Java Swing + Oracle 21c XE + JDBC
 
 A simple academic desktop application for hospital management.
 Includes Login, Registration, Patient, Doctor, Appointment, and Billing modules.
 
-🚀 Features
+Features
 
 Employee Login & Registration
 
@@ -19,7 +19,7 @@ Billing System
 
 Oracle Database Integration (JDBC)
 
-⚙️ Installation & Setup
+Installation & Setup
 1. Requirements
 
 Java JDK 8+
@@ -51,7 +51,7 @@ Add sample user:
 INSERT INTO reg VALUES('1001','TestUser','123');
 COMMIT;
 
-▶️ Running the Project
+ Running the Project
 
 Go to the src folder:
 
